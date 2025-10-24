@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 0.8em;
+    font-family: "Oswald", sans-serif;
+}
+
+body {
+    background-color: rgb(196, 26, 145);
+}
+
+header {
+    background-color: aqua;
+    text-align: center;
+    padding: 40px 0;
+}
+
+footer {
+    background-color: aqua;
+    padding: 20px 2rem;
+}
+
+h2 {
+    text-align: center;
+    font-family: "BBH Sans Hegarty", sans-serif;
+}
+
+#introduction {
+    background-color: bisque;
+    text-align: center;
+    padding: 2rem;
+}
+
+#info {
+    background-color: chocolate;
+    padding: 2rem;
+}
+
+#info ul li a {
+    display: block;
+    padding: 0.5rem;
+    border-left: 0.2rem solid transparent;
+}
+
+#info ul li a:hover {
+    background-color: #f9f9f9;
+    border-left-color: #0066cc;
+    padding-left: 1rem;
+}
+
+p {
+    text-align: justify;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    padding: 0 0 2rem;
+}
+
+p::first-line {
+    letter-spacing: 8px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-family: "BBH Sans Hegarty", sans-serif;
+}
+
+nav {
+    padding: 2rem;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 1.5rem;
+}
+
+#info ul {
+    list-style-type: circle;
+    font-size: 1.5rem;
+    justify-content: left;
+    display: block;
+}
+
+#content {
+    background-color: bisque;
+    text-align: center;
+    padding: 2rem;
+}
+
+ol {
+    font-size: 1.4rem;
+    text-align: left;
+    display: block;
+}
+
+dl {
+    font-size: 1.4rem;
+    text-align: left;
+    display: block;
+}
+
+#table ul {
+    list-style-type: disc;
+    font-size: 1.4rem;
+    text-align: left;
+    display: block;
+}
+
+table.table {
+    border: 5px solid crimson;
+    border-collapse: collapse;
+    color: white;
+    margin: 20px auto;
+}
+
+table.table td,
+table.table th {
+    border: 1px solid rgb(110, 220, 20);
+    padding: 15px
+}
+
+table.table td:nth-child(1) {
+    text-align: center;
+    color: rgb(255, 253, 127);
+    font-weight: bold;
+}
+
+
+table.table tbody tr:nth-child(4) {
+    background-color: rgba(255, 127, 238, 0.6);
+}
+
+.my-th {
+    color: rgb(44, 44, 44);
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(20, 220, 47);
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#articles li:nth-child(odd) {
+    background-color: aqua;
+}
+
+h2::after {
+    content: "Внимание!";
+    margin-left: 10px;
+    font-size: 12px;
+    background-color: rgb(255, 0, 0);
+}
+
+footer a:hover {
+    color: black;
+}
+
+footer a:focus {
+    color: black;
+}
+
+#info a:focus {
+    color: black;
+}
+
+#info a:hover {
+    color: black;
+    text-decoration: line-through;
+}
+
+em {
+    letter-spacing: 0.2rem;
+}
+
+main blockquote {
+    background-color: aquamarine;
+    font-style: oblique;
+}
+
+#paraobh p {
+    background-color: darkgoldenrod;
+}
+
+#paraobh p:lang(en) {
+    font-style: italic;
+    padding: 0.3rem;
+    background-color: cadetblue;
+}
+
+footer img {
+    border: 3px solid crimson;
+    padding: 1.5rem;
+    border-radius: 50px;
+}
+
+.no-bullets {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+p:lang(en) {
+    font-style: italic;
+    font-family: "Times New Roman", serif;
+    color: #8B4513;
+    background-color: #FFF8DC;
+    padding: 10px;
+    border-left: 4px solid #DAA520;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+#info ul li:nth-child(odd) {
+    background-color: #c8ff00;
+}
+
+#info ul li:nth-child(even) {
+    background-color: #00ff00;
+}
+
+#content ol li {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #2E8B57;
+    background-color: #F0FFF0;
+    padding: 8px 12px 0px 30px;
+    margin: 10px 0;
+    border-left: 4px solid #32CD32;
+    border-radius: 4px;
+}
+
+
+#info ul li a[href="article4.html"]::after {
+    content: "Важно!";
+    background-color: #ffeb3b;
+    color: #333;
+    border: 1px solid #ffc107;
+    border-radius: 3px;
+    padding: 2px 6px;
+    margin-left: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+caption {
+    font-size: 2rem;
+}
